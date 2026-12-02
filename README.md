@@ -1,107 +1,49 @@
 <div align="center">
-<!--
-<img src="https://capsule-render.vercel.app/api?type=waving&color=A0F0E2&height=120&section=header&fontColor=0f172a&fontSize=0&animation=fadeIn" width="100%"/>
--->
-  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExd3J1dGFycXg3Ym5oMHZ1OHpyNG9qNWIyNHNnazQxcDRia29qMWYwZCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/osm7o1nCvv7pR7AyGO/giphy.gif" width="180" height="180" style=""/>
 
-<!--
-<img src="https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3NjgyaXN2ZzVhMDFqZDh1Nnk4enNhNWlmaXpiaHJjajcxdndqMDB0YiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/kJbbcZXqkeWmz8pLb5/giphy.gif" width="180" height="180" style=""/>
--->
+  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExd3J1dGFycXg3Ym5oMHZ1OHpyNG9qNWIyNHNnazQxcDRia29qMWYwZCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/osm7o1nCvv7pR7AyGO/giphy.gif" width="170" height="170"/>
 
-<br/>
+  <br/>
 
-<!-- Animated SVG name/title 
-<img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=700&size=32&duration=3000&pause=800&color=A0F0E2&center=true&vCenter=true&width=600&lines=Viacheslav+Ignatev;Vue.js+%2F+Nuxt+%2F+Bitrix;Building+the+web+from+SEA+%F0%9F%8C%8A" alt="Typing SVG" />
--->
-<img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=700&size=28&duration=3000&pause=1200&color=A0F0E2&center=true&vCenter=true&width=400&lines=open+to+work;let's+build+something" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=700&size=28&duration=3000&pause=1200&color=A0F0E2&center=true&vCenter=true&width=400&lines=open+to+work;let%27s+build+something" alt="typing"/>
 
+  <br/>
 
-<br/>
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=A0F0E2&height=2&width=60%&section=header" width="60%"/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=A0F0E2&height=2&width=60%&section=header" width="60%"/>
+  <br/><br/>
 
-<br/><br/>
+  <img src="https://flagcdn.com/w40/ru.png" height="14" alt="Russia"/>
+  <img src="https://flagcdn.com/w40/th.png" height="14" alt="Thailand"/>
+  <img src="https://flagcdn.com/w40/vn.png" height="14" alt="Vietnam"/>
+  <img src="https://flagcdn.com/w40/my.png" height="14" alt="Malaysia"/>
 
-<!-- Status badges -->
-<img src="https://img.shields.io/badge/📍_Based_in-SEA_%7C_TH_%2F_VN_%2F_MY-A0F0E2?style=for-the-badge&labelColor=0f172a&color=A0F0E2&fontColor=0f172a"/>
-&nbsp;
-<!-- <img src="https://img.shields.io/badge/🔭_Open_to-Remote_Work-A0F0E2?style=for-the-badge&labelColor=0f172a&color=A0F0E2"/> -->
-&nbsp;
-<img src="https://img.shields.io/badge/💬_Telegram-@beachislove-A0F0E2?style=for-the-badge&logo=telegram&labelColor=0f172a&color=A0F0E2&logoColor=A0F0E2"/>
+  <br/><br/>
+
+  <a href="https://t.me/beachislove"><img src="https://img.shields.io/badge/%40beachislove-0f172a?style=for-the-badge&logo=telegram&logoColor=A0F0E2&labelColor=0f172a"/></a>
 
 </div>
 
 <br/>
 
----
-<!--
-## ⬡ &nbsp;Stack
+frontend engineer. vue, nuxt, typescript.
+telegram mini apps, landings, ui kits. sometimes game dev.
+
+<br/>
+
+## ◈ &nbsp;Stack
 
 <div align="center">
-
-<table>
-<tr>
-<td align="center" width="110">
-  <img src="https://skillicons.dev/icons?i=vue" width="48"/><br/>
-  <sub><b>Vue.js</b></sub>
-</td>
-<td align="center" width="110">
-  <img src="https://skillicons.dev/icons?i=nuxtjs" width="48"/><br/>
-  <sub><b>Nuxt</b></sub>
-</td>
-<td align="center" width="110">
-  <img src="https://skillicons.dev/icons?i=js" width="48"/><br/>
-  <sub><b>JavaScript</b></sub>
-</td>
-<td align="center" width="110">
-  <img src="https://skillicons.dev/icons?i=php" width="48"/><br/>
-  <sub><b>PHP</b></sub>
-</td>
-<td align="center" width="110">
-  <img src="https://skillicons.dev/icons?i=tailwind" width="48"/><br/>
-  <sub><b>Tailwind</b></sub>
-</td>
-<td align="center" width="110">
-  <img src="https://skillicons.dev/icons?i=git" width="48"/><br/>
-  <sub><b>Git</b></sub>
-</td>
-</tr>
-</table>
-
+  <img src="https://skillicons.dev/icons?i=vue,nuxtjs,ts,js,html,css,sass,tailwind,php,git,vite,figma,docker&perline=13" alt="stack"/>
 </div>
 
----
--->
-## ◈ &nbsp;GitHub Stats
+## ◈ &nbsp;Stats
 
 <div align="center">
-<img width="65%" src="https://streak-stats.demolab.com/?user=s4m5apu3l&hide_border=true&stroke=A0F0E2&ring=A0F0E2&fire=64DFCA&background=0f172a&currStreakNum=A0F0E2&sideNums=A0F0E2&dates=475569&sideLabels=cbd5e1&currStreakLabel=A0F0E2"/>
-
-</div>
-
-<!--
----
-
-## ⬡ &nbsp;Socials
-
-<div align="center">
-<a href="https://t.me/beachislove">
-  <img src="https://img.shields.io/badge/Telegram-@beachislove-A0F0E2?style=for-the-badge&logo=telegram&logoColor=A0F0E2&labelColor=0f172a&color=0f172a"/>
-</a>
-
-</div>
-
----
--->
-
-## ◈ &nbsp;Codewars
-
-<div align="center">
-  <img src="https://www.codewars.com/users/s4m5apu3l/badges/large"/>
+  <img width="65%" src="https://streak-stats.demolab.com/?user=s4m5apu3l&hide_border=true&stroke=A0F0E2&ring=A0F0E2&fire=64DFCA&background=0f172a&currStreakNum=A0F0E2&sideNums=A0F0E2&dates=475569&sideLabels=cbd5e1&currStreakLabel=A0F0E2" alt="streak"/>
 </div>
 
 <br/>
 
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=A0F0E2&height=80&section=footer&fontColor=0f172a"/>
+  <img src="assets/knight.png" width="100%" alt="knight at vigil"/>
 </div>
