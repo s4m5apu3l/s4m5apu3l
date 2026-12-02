@@ -1,3 +1,5 @@
+<img src="https://capsule-render.vercel.app/api?type=waving&color=A0F0E2&height=120&section=header&fontColor=0f172a&fontSize=0&animation=fadeIn" width="100%"/>
+
 <div align="center">
 
   <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExd3J1dGFycXg3Ym5oMHZ1OHpyNG9qNWIyNHNnazQxcDRia29qMWYwZCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/osm7o1nCvv7pR7AyGO/giphy.gif" width="170" height="170"/>
@@ -12,10 +14,10 @@
 
   <br/><br/>
 
-  <img src="https://flagcdn.com/w40/ru.png" height="14" alt="Russia"/>
   <img src="https://flagcdn.com/w40/th.png" height="14" alt="Thailand"/>
   <img src="https://flagcdn.com/w40/vn.png" height="14" alt="Vietnam"/>
-  <img src="https://flagcdn.com/w40/my.png" height="14" alt="Malaysia"/>
+  <br/>
+  <sub>based in th / vn</sub>
 
   <br/><br/>
 
@@ -29,12 +31,6 @@ frontend engineer. vue, nuxt, typescript.
 telegram mini apps, landings, ui kits. sometimes game dev.
 
 <br/>
-
-## ◈ &nbsp;Stack
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=vue,nuxtjs,ts,js,html,css,sass,tailwind,php,git,vite,figma,docker&perline=13" alt="stack"/>
-</div>
 
 ## ◈ &nbsp;Stats
 
