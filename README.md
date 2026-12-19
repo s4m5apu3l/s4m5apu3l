@@ -10,7 +10,7 @@
 <br/>
 <a href="https://t.me/beachislove"><img src="https://img.shields.io/badge/%40beachislove-0f172a?style=for-the-badge&logo=telegram&logoColor=A0F0E2&labelColor=0f172a"/></a>
 <br/>
-<sub>frontend engineer. vue, nuxt, typescript. telegram mini apps, landings, ui kits.</sub>
+<sub>fullstack engineer.</sub>
 </div>
 
 ## ◈ &nbsp;Stats
