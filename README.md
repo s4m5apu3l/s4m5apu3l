@@ -20,5 +20,5 @@
 </div>
 <br/>
 <div align="center">
-  <img src="assets/olonkho-rider.png" width="100%" alt="olonkho bogatyr on horseback"/>
+  <img src="assets/olonkho-rider-full.png" width="100%" alt="olonkho bogatyr on horseback"/>
 </div>
